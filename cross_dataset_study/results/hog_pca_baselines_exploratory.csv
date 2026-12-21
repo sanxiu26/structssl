@@ -1,0 +1,5 @@
+dataset,method,validation_accuracy,selected_C,test_accuracy,feature_dimensions
+MNIST,HOG-9bin-cell4-L2Hys,0.987,0.1,0.9874,1296
+MNIST,Raw-pixel-PCA-128,,0.1,0.9147,128
+CIFAR-10-gray28,HOG-9bin-cell4-L2Hys,,0.1,0.5034,1296
+CIFAR-10-RGB32,HOG-9bin-cell4-L2Hys-channel-max,,0.1,0.5469,1764

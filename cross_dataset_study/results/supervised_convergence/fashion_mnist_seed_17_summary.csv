@@ -1,0 +1,2 @@
+dataset,architecture,seed,train_examples,validation_examples,test_examples,epochs_completed,best_epoch,best_validation_accuracy,best_validation_loss,test_accuracy_at_best_validation,batch_size,learning_rate,weight_decay,augmentation
+Fashion-MNIST,fashion-wide-32-64-64-linear,17,55000,5000,10000,40,21,0.91440000,0.28053936,0.91260000,256,0.001,0.0001,none

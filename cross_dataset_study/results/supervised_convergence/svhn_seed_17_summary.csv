@@ -1,0 +1,2 @@
+dataset,architecture,seed,train_examples,validation_examples,test_examples,epochs_completed,best_epoch,best_validation_accuracy,best_validation_loss,test_accuracy_at_best_validation,batch_size,learning_rate,weight_decay,augmentation
+SVHN,svhn-wide-32-64-64-linear-grid8,17,65931,7326,26032,40,16,0.88465738,0.41843140,0.86155501,256,0.001,0.0001,none

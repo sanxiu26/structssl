@@ -1,0 +1,2 @@
+dataset,architecture,seed,train_examples,validation_examples,test_examples,epochs_completed,best_epoch,best_validation_accuracy,best_validation_loss,test_accuracy_at_best_validation,batch_size,learning_rate,weight_decay,augmentation
+CIFAR-10,cifar-compact-16-32-32-linear-grid8,17,45000,5000,10000,40,40,0.64680000,1.02240462,0.65620000,256,0.001,0.0001,reflect-pad-4 random crop and horizontal flip

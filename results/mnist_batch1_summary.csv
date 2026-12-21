@@ -1,0 +1,4 @@
+dataset,architecture,seed_count,seeds,validation_accuracy_mean_pct,validation_accuracy_95ci_low_pct,validation_accuracy_95ci_high_pct,gain_vs_compact_mean_pp,gain_vs_compact_95ci_low_pp,gain_vs_compact_95ci_high_pp
+mnist,compact,3,17;29;43,94.7000,94.2697,95.1303,0.0000,0.0000,0.0000
+mnist,deep,3,17;29;43,94.2333,91.4970,96.9696,-0.4667,-3.4094,2.4761
+mnist,wide,3,17;29;43,95.0333,93.2885,96.7781,0.3333,-1.4291,2.0957

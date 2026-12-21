@@ -1,0 +1,2 @@
+dataset,architecture,seed,train_examples,validation_examples,test_examples,epochs_completed,best_epoch,best_validation_accuracy,best_validation_loss,test_accuracy_at_best_validation,batch_size,learning_rate,weight_decay,augmentation
+MNIST,structural-compact-backbone-linear,17,55000,5000,10000,40,13,0.98800000,0.05879133,0.98550000,256,0.001,0.0001,none

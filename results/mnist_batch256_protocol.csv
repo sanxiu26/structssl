@@ -1,0 +1,4 @@
+dataset,split_protocol,preprocessing,architecture,parameter_count,seed,train_images,validation_images,epochs,batch_size,optimizer_steps,structural_loss,random_validation_accuracy,trained_validation_accuracy,accuracy_gain_percentage_points,training_seconds
+mnist,class-stratified holdout from the source training partition,native grayscale/RGB; source resolution retained when divisible by 4,compact,14114,17,4000,1000,3,256,48,0.62741316,0.91500002,0.94800001,3.3000,12.18
+mnist,class-stratified holdout from the source training partition,native grayscale/RGB; source resolution retained when divisible by 4,compact,14114,29,4000,1000,3,256,48,0.71591926,0.91100001,0.93300003,2.2000,9.51
+mnist,class-stratified holdout from the source training partition,native grayscale/RGB; source resolution retained when divisible by 4,compact,14114,43,4000,1000,3,256,48,0.67530125,0.89999998,0.94999999,5.0000,9.50

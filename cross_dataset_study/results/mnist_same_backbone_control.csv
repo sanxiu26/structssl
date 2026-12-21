@@ -1,0 +1,4 @@
+dataset,architecture,split_seed,training_seed,train_examples,validation_examples,test_examples,epochs,batch_size,learning_rate,weight_decay,best_epoch,best_validation_accuracy,reloaded_test_accuracy,structural_probe_test_accuracy,accuracy_delta_vs_structural_probe_pp,parameter_count,training_seconds
+MNIST,structural-compact-backbone-linear,17,17,55000,5000,10000,5,256,0.001,0.0001,4,0.98200000,0.98280000,0.97420000,0.8600,29738,347.56
+MNIST,structural-compact-backbone-linear,17,18,55000,5000,10000,5,256,0.001,0.0001,5,0.97920000,0.98130000,0.97090000,1.0400,29738,500.38
+MNIST,structural-compact-backbone-linear,17,19,55000,5000,10000,5,256,0.001,0.0001,5,0.98000000,0.98199999,0.97460000,0.7400,29738,181.09

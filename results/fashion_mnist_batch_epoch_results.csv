@@ -1,0 +1,4 @@
+run_id,timestamp_utc,unsupervised_train_images,probe_train_images,test_images,batch_size,epochs,optimizer_steps,mean_structural_loss,baseline_test_accuracy,trained_test_accuracy,accuracy_delta_percentage_points,structural_training_seconds,total_trial_seconds,probe_epochs,seed
+32c827e8-f64a-4c13-983d-45134b6b96f4,2026-12-19T02:07:57.374958+00:00,60000,60000,10000,256,1,235,0.52088163,0.86260003,0.88370001,2.1100,46.00,65.52,5,17
+32c827e8-f64a-4c13-983d-45134b6b96f4,2026-12-19T02:10:44.677630+00:00,60000,60000,10000,256,3,705,0.24246683,0.86260003,0.89310002,3.0500,140.71,160.41,5,17
+32c827e8-f64a-4c13-983d-45134b6b96f4,2026-12-19T02:15:10.396366+00:00,60000,60000,10000,256,5,1175,0.18485878,0.86260003,0.89880002,3.6200,234.82,254.44,5,17

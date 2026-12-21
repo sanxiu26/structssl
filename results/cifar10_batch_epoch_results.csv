@@ -1,0 +1,4 @@
+run_id,timestamp_utc,preprocessing,unsupervised_train_images,probe_train_images,test_images,batch_size,epochs,optimizer_steps,mean_structural_loss,baseline_test_accuracy,trained_test_accuracy,accuracy_delta_percentage_points,structural_training_seconds,total_trial_seconds,probe_epochs,seed
+3b394aa2-77ce-4f4d-b9cc-e37adc866f0b,2026-12-19T02:44:44.163601+00:00,RGB luminance to grayscale; antialiased bilinear resize 32x32 to 28x28,50000,50000,10000,256,1,196,0.78276722,0.39620000,0.47600001,7.9800,41.88,57.49,5,17
+3b394aa2-77ce-4f4d-b9cc-e37adc866f0b,2026-12-19T02:47:15.408187+00:00,RGB luminance to grayscale; antialiased bilinear resize 32x32 to 28x28,50000,50000,10000,256,3,588,0.26888259,0.39620000,0.49230000,9.6100,130.08,146.17,5,17
+3b394aa2-77ce-4f4d-b9cc-e37adc866f0b,2026-12-19T02:51:09.524339+00:00,RGB luminance to grayscale; antialiased bilinear resize 32x32 to 28x28,50000,50000,10000,256,5,980,0.21456237,0.39620000,0.50050002,10.4300,206.09,224.06,5,17

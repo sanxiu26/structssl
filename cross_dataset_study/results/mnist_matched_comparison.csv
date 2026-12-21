@@ -1,0 +1,4 @@
+dataset,split_seed,training_seed,train_examples,validation_examples,test_examples,epochs,batch_size,structural_loss_last_epoch,supervised_validation_accuracy,supervised_test_accuracy,supervised_embedding_probe_validation_accuracy,supervised_embedding_probe_test_accuracy,random_structural_probe_validation_accuracy,random_structural_probe_test_accuracy,trained_structural_probe_validation_accuracy,trained_structural_probe_test_accuracy,structural_training_seconds
+MNIST,17,17,55000,5000,10000,5,256,0.11614250,0.98780000,0.98890000,0.98700000,0.98960000,0.95740000,0.96050000,0.97380000,0.97420000,398.43
+MNIST,17,18,55000,5000,10000,5,256,0.12620395,0.98780000,0.98820000,0.98720000,0.98910000,0.95280000,0.95810000,0.96920000,0.97090000,625.71
+MNIST,17,19,55000,5000,10000,5,256,0.12480949,0.98560000,0.98910000,0.98500000,0.98920000,0.95620000,0.95390000,0.97220000,0.97460000,247.19
